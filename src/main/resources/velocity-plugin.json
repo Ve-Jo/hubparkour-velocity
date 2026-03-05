@@ -1,0 +1,8 @@
+{
+  "id": "hubparkour-velocity",
+  "name": "HubParkourVelocity",
+  "version": "1.0.0",
+  "main": "org.ayosynk.hubparkour.velocity.HubParkourVelocityPlugin",
+  "authors": ["AyoSynk"],
+  "dependencies": []
+}
